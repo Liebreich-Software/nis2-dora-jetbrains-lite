@@ -1,0 +1,7 @@
+.gradle/
+.intellijPlatform/
+build/
+.idea/
+*.iml
+out/
+.nis2-dora-evidence/

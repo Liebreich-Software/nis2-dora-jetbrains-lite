@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+  <rect x="2" y="2" width="36" height="36" rx="9" fill="#111827" stroke="#38BDF8" stroke-width="1.2"/>
+  <path d="M20 7L30 11.2V19.6C30 25.8 25.7 30.8 20 33C14.3 30.8 10 25.8 10 19.6V11.2L20 7Z" fill="#1E3A5F" stroke="#7DD3FC" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M15.8 20.2L18.7 23.1L24.5 16.9" stroke="#34D399" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="15.2" text-anchor="middle" fill="#E0F2FE" font-family="sans-serif" font-size="4.6" font-weight="700">EU</text>
+</svg>
