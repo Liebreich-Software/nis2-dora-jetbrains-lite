@@ -15,4 +15,4 @@
 ## Links & Pro Edition
 - **Pro Edition (#37721):** [NIS2 & DORA Live Compliance Guard Pro on JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37721-nis2--dora-live-compliance-guard)
 - **Free Online Check:** [NIS2 & DORA Readiness Check](https://liebreichsoftware.com/tools/de/dora-nis2-check/)
-- **EU Compliance Suite & Support:** [liebreichsoftware.com/apps](https://liebreichsoftware.com/apps/#jetbrains-marketplace) · [Support](https://liebreichsoftware.com/support.html) (all German B2B service packages quoted as final prices per § 19 UStG, no VAT charged).
+- **EU Compliance Suite & Support:** [liebreichsoftware.com/apps/jetbrains/](https://liebreichsoftware.com/apps/jetbrains/) · [Support](https://liebreichsoftware.com/support.html) (all German B2B service packages quoted as final prices per § 19 UStG, no VAT charged).
